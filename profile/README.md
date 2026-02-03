@@ -36,7 +36,7 @@ All of this runs on a **cloud-native, open-source–first stack**, designed to sca
 ---
 
 ## Repository overview
-
+ 
 | Repository | Purpose |
 |---|---|
 | **ackraum-platform** | Core application runtime: web app, API, collaboration server, workers |
